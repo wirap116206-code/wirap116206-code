@@ -1,3 +1,4 @@
+
 <h2 align="left">Hello World! 👋 I'm Ricksan Wira 😹</h2>
 
 <p align="left">
@@ -18,8 +19,10 @@ from designing user interfaces to developing APIs and managing databases.
 ### 🚀 What I Do
 
 - 💻 Build web applications with <strong>React, Next.js, Node.js, and Express.js</strong>
+- ⚙️ Develop backend applications and REST APIs with <strong>Golang and Gin</strong>
 - 📱 Explore mobile development with <strong>React Native & Expo</strong>
 - 🗄️ Work with <strong>MongoDB, PostgreSQL, Supabase, and MySQL</strong>
+- 🐳 Explore containerization and application deployment with <strong>Docker</strong>
 - 🔌 Build and consume <strong>REST APIs</strong>
 - 🛠️ Use <strong>Git & GitHub</strong> for version control
 - 🧠 Improve my problem-solving and software engineering skills
@@ -27,7 +30,8 @@ from designing user interfaces to developing APIs and managing databases.
 ### 🌱 Currently Learning
 
 I'm currently focused on strengthening my JavaScript ecosystem,
-backend development, database management, and software engineering fundamentals.
+Golang backend development, database management, Docker,
+and software engineering fundamentals.
 
 ### 🎯 My Goal
 
@@ -48,6 +52,9 @@ building, learning, experimenting, and improving.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
 <img width="12" />
 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="Golang" />
+<img width="12" />
+
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React" />
 <img width="12" />
 
@@ -58,6 +65,12 @@ building, learning, experimenting, and improving.
 <img width="12" />
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="Express.js" />
+<img width="12" />
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gin/gin-original.svg" height="40" alt="Gin" />
+<img width="12" />
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
 <img width="12" />
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
