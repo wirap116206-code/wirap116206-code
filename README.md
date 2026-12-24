@@ -18,7 +18,7 @@ from designing user interfaces to developing APIs and managing databases.
 
 ### 🚀 What I Do
 
-- 💻 Build web applications with <strong>React, Next.js, Node.js, and Express.js</strong>
+- 💻 Build web applications with <strong>React, Next.js, Node.js, Express.js, PHP, and Laravel</strong>
 - ⚙️ Develop backend applications and REST APIs with <strong>Golang and Gin</strong>
 - 📱 Explore mobile development with <strong>React Native & Expo</strong>
 - 🗄️ Work with <strong>MongoDB, PostgreSQL, Supabase, and MySQL</strong>
@@ -30,8 +30,8 @@ from designing user interfaces to developing APIs and managing databases.
 ### 🌱 Currently Learning
 
 I'm currently focused on strengthening my JavaScript ecosystem,
-Golang backend development, database management, Docker,
-and software engineering fundamentals.
+PHP and Laravel development, Golang backend development,
+database management, Docker, and software engineering fundamentals.
 
 ### 🎯 My Goal
 
@@ -50,6 +50,12 @@ building, learning, experimenting, and improving.
 <img width="12" />
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
+<img width="12" />
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" />
+<img width="12" />
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="Laravel" />
 <img width="12" />
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="Golang" />
